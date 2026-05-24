@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: #74512D;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo{
+    width: 3em;
+    height: 3em;
+    animation: pulse 3s infinite ease-in-out
+}
+
+.navLinks{
+    display: flex;
+    list-style: none;
+}
+
+.navLinks li{
+    margin-left: 20px;
+}
+
+.navLinks a{
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.hero{
+    height: 80vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                url('img/coffee2.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h2{
+    font-size: 3rem;
+    margin-bottom: 10px;
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+@keyframes pulse{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.1);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+
+.btn{
+    display: inline-block;
+    background: #A67B5B;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: transform 0.4s ease, background 0.3s ease;
+}
+
+.btn:hover{
+    transform : translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.menu-section{
+    padding: 50px 5%;
+    text-align: center;
+
+    background: rgb(245, 241, 220);
+}
+
+.menu-section h2{
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+.menu-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.menu-item{
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.menu-item h3{
+    color: #543310 ;
+    margin-bottom: 10px;
+}
+
+.menu-item span{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #543310;
+}
+
+.menu-item:hover{
+    transform: scale(1);
+    border: 1pz solid #543310;
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #543310;
+    color: #F8F4E1;
+}
+
+html{
+    scroll-behavior: smooth;
+}

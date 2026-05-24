@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: "Poppins",sans-serif;
+        }
+        .header-info{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px;
+            background-color: rgba(201, 158, 103, 0.5);
+        }
+        .content-logo{
+            width: 50px;
+        }
+         a{
+            text-decoration: none;
+            color: white;
+            margin-right: 10px;
+        }
+        .img-box{
+            width: 300px;
+            height: 300px;
+            background-color: rgb(142, 85, 25);
+            border-radius: 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .card-img{
+            border: 1px solid black;
+            width: 250px;
+            height: 162.72px;
+            border-radius: 25px;
+        }
+        .package{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-direction: row;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-info">
+            <img src="img/coffee-cup.png" alt="" class="content-logo" style="border-radius: 25px;">
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+    <div class="package">
+        <div class="info-detail">
+            <div class="img-box">
+                <div class="card-img">
+                    <img src="img/coffee1.jpg" alt="coffee1" width="100%">
+                </div> <br>
+                <div class="card-txt">
+                    <p class="title">Americano</p>
+                </div>
+            </div>
+            <div class="img-box">
+                <div class="card-img">
+                    <img src="img/coffee2.jpg" alt="coffee2" width="100%">
+                </div> <br>
+                <div class="card-txt">
+                    <p class="title">Cappuccino</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
